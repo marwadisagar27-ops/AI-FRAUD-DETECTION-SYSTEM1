@@ -9,10 +9,10 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardScaler
 
 # All paths are resolved from this file, so scripts work from any directory.
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
-DATASET_PATH = PROJECT_ROOT / "dataset" / "fraud_detection_dataset.csv"
-MODEL_PATH = PROJECT_ROOT / "models" / "fraud_detection_model.pkl"
-DOCS_DIR = PROJECT_ROOT / "docs"
+PROJECT_ROOT = Path(__file__).resolve().parent
+DATASET_PATH = PROJECT_ROOT / "fraud_detection_dataset.csv"
+MODEL_PATH = PROJECT_ROOT / "fraud_detection_model.pkl"
+DOCS_DIR = PROJECT_ROOT 
 
 TRANSACTION_TYPES = ["UPI", "Card Payment", "Online Transfer", "ATM Withdrawal", "Wallet"]
 MERCHANT_CATEGORIES = ["Grocery", "Electronics", "Travel", "Gaming", "Fashion",
