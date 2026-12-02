@@ -1,0 +1,20 @@
+digraph flow {
+  dpi=180; ranksep=0.3; bgcolor=white;
+  node [shape=box, style="rounded,filled", fillcolor="#e8f0fb", color="#2a5d9f", fontname="Helvetica"];
+  edge [fontname="Helvetica", fontsize=11];
+  start [label="Start", shape=oval];
+  input [label="Enter transaction details", shape=parallelogram];
+  valid [label="Inputs valid?", shape=diamond];
+  error [label="Show error message", fillcolor="#fde2e2"];
+  prep [label="Apply saved preprocessing\n(encoding, log, scaling)"];
+  score [label="Model computes fraud probability"];
+  decide [label="Probability >= 0.5?", shape=diamond];
+  fraud [label="Red fraud alert", fillcolor="#f8c9c9", color="#c62828"];
+  legit [label="Green legitimate result", fillcolor="#d4edd6", color="#2e7d32"];
+  stop [label="End", shape=oval];
+  start -> input -> valid;
+  valid -> error [label="No"]; error -> input;
+  valid -> prep [label="Yes"]; prep -> score -> decide;
+  decide -> fraud [label="Yes"]; decide -> legit [label="No"];
+  fraud -> stop; legit -> stop;
+}

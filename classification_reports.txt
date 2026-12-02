@@ -1,0 +1,43 @@
+
+=== Logistic Regression ===
+Accuracy: 0.838 | Precision: 0.462 | Recall: 0.842 | F1-score: 0.596 | ROC-AUC: 0.922
+CV Recall: 0.843 | CV F1: 0.631 | Selection score: 0.737
+Confusion matrix [[TN, FP], [FN, TP]]: [[287, 56], [9, 48]]
+              precision    recall  f1-score   support
+
+  Legitimate       0.97      0.84      0.90       343
+       Fraud       0.46      0.84      0.60        57
+
+    accuracy                           0.84       400
+   macro avg       0.72      0.84      0.75       400
+weighted avg       0.90      0.84      0.86       400
+
+
+=== Decision Tree ===
+Accuracy: 0.780 | Precision: 0.363 | Recall: 0.719 | F1-score: 0.482 | ROC-AUC: 0.860
+CV Recall: 0.712 | CV F1: 0.517 | Selection score: 0.614
+Confusion matrix [[TN, FP], [FN, TP]]: [[271, 72], [16, 41]]
+              precision    recall  f1-score   support
+
+  Legitimate       0.94      0.79      0.86       343
+       Fraud       0.36      0.72      0.48        57
+
+    accuracy                           0.78       400
+   macro avg       0.65      0.75      0.67       400
+weighted avg       0.86      0.78      0.81       400
+
+
+=== Random Forest ===
+Accuracy: 0.828 | Precision: 0.445 | Recall: 0.860 | F1-score: 0.587 | ROC-AUC: 0.916
+CV Recall: 0.821 | CV F1: 0.583 | Selection score: 0.702
+Confusion matrix [[TN, FP], [FN, TP]]: [[282, 61], [8, 49]]
+              precision    recall  f1-score   support
+
+  Legitimate       0.97      0.82      0.89       343
+       Fraud       0.45      0.86      0.59        57
+
+    accuracy                           0.83       400
+   macro avg       0.71      0.84      0.74       400
+weighted avg       0.90      0.83      0.85       400
+
+Best model: Logistic Regression

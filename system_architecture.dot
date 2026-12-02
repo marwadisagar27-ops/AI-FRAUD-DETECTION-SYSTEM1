@@ -1,0 +1,18 @@
+digraph architecture {
+  rankdir=TB; nodesep=0.5; ranksep=0.5; dpi=180; bgcolor=white;
+  node [shape=box, style="rounded,filled", fillcolor="#e8f0fb", color="#2a5d9f", fontname="Helvetica", margin="0.2,0.1"];
+  edge [fontname="Helvetica", fontsize=11, color="#555555"];
+  subgraph cluster_train { label="Training (offline)"; fontname="Helvetica"; color="#999999"; style=dashed;
+    csv [label="Synthetic dataset\n(CSV)"]; prep [label="Validation and\ntrain-test split"];
+    train [label="Pipelines: preprocessing +\nLR / Decision Tree / Random Forest"];
+    eval [label="Cross-validation selection\nand test evaluation"];
+    csv -> prep -> train -> eval; }
+  model [label="Saved model bundle (.pkl)\npipeline + metrics", shape=cylinder, fillcolor="#fff3d6"];
+  subgraph cluster_app { label="Application (Streamlit)"; fontname="Helvetica"; color="#999999"; style=dashed;
+    user [label="User"]; ui [label="Web dashboard\n4 pages"]; check [label="Input validation"];
+    predict [label="Prediction engine"]; out [label="Result and probability"];
+    user -> ui -> check -> predict -> out; }
+  eval -> model [label="save best"];
+  model -> predict [label="load"];
+  csv -> ui [label="analysis data", style=dotted, constraint=false];
+}
