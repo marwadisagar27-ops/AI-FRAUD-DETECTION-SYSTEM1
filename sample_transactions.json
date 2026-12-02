@@ -1,7 +1,0 @@
-[
-  {"name": "Sample 1: routine grocery purchase", "Transaction_Amount": 850, "Transaction_Type": "UPI", "Account_Age_Days": 1200, "Transaction_Hour": 14, "Location_Mismatch": 0, "Failed_Transactions": 0, "Merchant_Category": "Grocery", "Device_Changed": 0, "Previous_Transaction_Amount": 900},
-  {"name": "Sample 2: night transfer from a new device", "Transaction_Amount": 48000, "Transaction_Type": "Online Transfer", "Account_Age_Days": 35, "Transaction_Hour": 2, "Location_Mismatch": 1, "Failed_Transactions": 3, "Merchant_Category": "Electronics", "Device_Changed": 1, "Previous_Transaction_Amount": 1200},
-  {"name": "Sample 3: normal utility bill", "Transaction_Amount": 1500, "Transaction_Type": "Card Payment", "Account_Age_Days": 900, "Transaction_Hour": 11, "Location_Mismatch": 0, "Failed_Transactions": 0, "Merchant_Category": "Utilities", "Device_Changed": 0, "Previous_Transaction_Amount": 1450},
-  {"name": "Sample 4: risky gaming wallet payment", "Transaction_Amount": 15000, "Transaction_Type": "Wallet", "Account_Age_Days": 60, "Transaction_Hour": 3, "Location_Mismatch": 1, "Failed_Transactions": 2, "Merchant_Category": "Gaming", "Device_Changed": 1, "Previous_Transaction_Amount": 2000},
-  {"name": "Sample 5: moderate risk (new location, late evening)", "Transaction_Amount": 3000, "Transaction_Type": "Card Payment", "Account_Age_Days": 700, "Transaction_Hour": 22, "Location_Mismatch": 1, "Failed_Transactions": 0, "Merchant_Category": "Travel", "Device_Changed": 0, "Previous_Transaction_Amount": 6000}
-]
